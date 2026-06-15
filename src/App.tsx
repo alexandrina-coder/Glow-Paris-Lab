@@ -7,7 +7,9 @@ import BookingForm from './components/BookingForm';
 import About from './components/About';
 import Gallery from './components/Gallery';
 import Testimonials from './components/Testimonials';
+import FAQ from './components/FAQ';
 import Footer from './components/Footer';
+import BrandWhatsAppBubble from './components/BrandWhatsAppBubble';
 
 export default function App() {
   const [isBookingOpen, setIsBookingOpen] = useState(false);
@@ -70,8 +72,14 @@ export default function App() {
       {/* 7. Client Reviews / Testimonials */}
       <Testimonials />
 
-      {/* 8. Unified Contact / Footer including newsletter inscription */}
+      {/* 8. Frequently Asked Questions */}
+      <FAQ />
+
+      {/* 9. Unified Contact / Footer including newsletter inscription */}
       <Footer />
+
+      {/* WhatsApp Chat Support Bubble */}
+      <BrandWhatsAppBubble />
 
       {/* 9. Dynamic Booking Form Slider Drawer overlay */}
       <BookingForm
