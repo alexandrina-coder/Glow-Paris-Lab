@@ -1,0 +1,6 @@
+{
+  "name": "Glow Paris Lab",
+  "description": "A premium Parisian beauty lab and luxury skincare studio offering personalized skin rituals, advanced diagnostics, and customized treatment bookings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

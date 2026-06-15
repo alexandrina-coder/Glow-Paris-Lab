@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  
+  --color-cream: #FCFAF7;
+  --color-blush: #FAF0EC;
+  --color-gold-muted: #C5A880;
+  --color-taupe: #7D6B65;
+  --color-charcoal: #1E1A18;
+
+  --breakpoint-xs: 390px;
+}
+
+/* Global focus and accessibility alignments */
+*:focus-visible {
+  outline: 2px solid var(--color-gold-muted);
+  outline-offset: 4px;
+}
+
+/* Custom premium scrollbar styling to fit the editorial context */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FCFAF7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FAF0EC;
+  border-radius: 9999px;
+  border: 1px solid #FCFAF7;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A880;
+}
+
+/* Hide scrollbars for pristine look */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
